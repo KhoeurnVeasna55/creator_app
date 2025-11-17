@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "477480444570",
+    "project_id": "creator-shop-app",
+    "storage_bucket": "creator-shop-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477480444570:android:c2a6eb2334a6e37fb73523",
+        "android_client_info": {
+          "package_name": "com.example.creator_shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2XVIX-4LeTc6nDdADFbjxCFfy5Yf-gc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
