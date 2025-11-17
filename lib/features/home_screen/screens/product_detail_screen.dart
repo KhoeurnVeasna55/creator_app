@@ -269,26 +269,23 @@ class _ProductDetailScreenState extends ConsumerState<ProductDetailScreen> {
             ),
           ],
           flexibleSpace: FlexibleSpaceBar(
-            background: Hero(
-              tag: 'product-${product.id}',
-              child: Container(
-                color: Colors.grey.shade100,
-                child: CachedNetworkImage(
-                  imageUrl: SafeImage.url(productImage),
-                  fit: BoxFit.contain,
-                  placeholder: (_, __) => Center(
-                    child: CircularProgressIndicator(
-                      strokeWidth: 2,
-                      color: Colors.grey.shade400,
-                    ),
+            background: Container(
+              color: Colors.grey.shade100,
+              child: CachedNetworkImage(
+                imageUrl: SafeImage.url(productImage),
+                fit: BoxFit.contain,
+                placeholder: (_, __) => Center(
+                  child: CircularProgressIndicator(
+                    strokeWidth: 2,
+                    color: Colors.grey.shade400,
                   ),
-                  errorWidget: (_, __, ___) => Container(
-                    color: Colors.grey.shade200,
-                    child: Icon(
-                      Icons.image_not_supported_outlined,
-                      size: 80,
-                      color: Colors.grey.shade400,
-                    ),
+                ),
+                errorWidget: (_, __, ___) => Container(
+                  color: Colors.grey.shade200,
+                  child: Icon(
+                    Icons.image_not_supported_outlined,
+                    size: 80,
+                    color: Colors.grey.shade400,
                   ),
                 ),
               ),
